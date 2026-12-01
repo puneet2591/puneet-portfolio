@@ -75,6 +75,18 @@ export default function Home() {
 
   const experience = [
     {
+      title: "Technical Lead",
+      company: "GSPANN Technologies",
+      period: "Apr 2026 - Present",
+      highlights: [
+        "Developing scalable iOS applications using Swift and SwiftUI",
+        "Implementing Clean Architecture patterns for robust app structure",
+        "Leveraging AI tools to accelerate development processes",
+        "Using Jira, Confluence, and SourceTree for project management and Git version control",
+      ],
+      tech: ["Swift", "SwiftUI", "Clean Architecture", "AI", "Jira", "Confluence", "SourceTree", "Git"],
+    },
+    {
       title: "Senior iOS Engineer",
       company: "Tata Consultancy Service",
       period: "Jul 2023 - Jun 2025",
@@ -243,7 +255,7 @@ export default function Home() {
                     ? "bg-gradient-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent" 
                     : "text-accent"
                 }`}>
-                  Senior iOS Engineer
+                  Technical Lead
                 </span>
               </div>
               <h1 className={`text-6xl md:text-7xl font-bold leading-tight ${
@@ -254,7 +266,7 @@ export default function Home() {
                 Puneet Mahajan
               </h1>
               <p className="text-lg text-foreground/80 leading-relaxed max-w-lg">
-                Building scalable, high-performance iOS applications with 9+ years of expertise in Swift, SwiftUI, and modern architecture patterns. Passionate about clean code and exceptional user experiences.
+                Building scalable, high-performance iOS applications with 10+ years of expertise in Swift, SwiftUI, AI integration, and modern architecture patterns. Passionate about clean code and exceptional user experiences.
               </p>
               <div className="flex gap-4 pt-4">
                 <a href="mailto:puneetonly12@gmail.com">
@@ -324,7 +336,7 @@ export default function Home() {
               </a>
             </div>
             <p className={`text-lg leading-relaxed ${theme === "dark" ? "text-slate-200" : "text-foreground/80"}`}>
-              I'm a Senior iOS Developer based in Pune, India, with 9+ years of experience crafting innovative mobile applications. My expertise spans Swift, SwiftUI, UIKit, and modern architectural patterns like MVVM and Clean Architecture.
+              I'm a Technical Lead based in Pune, India, with 10+ years of experience crafting innovative mobile applications. My expertise spans Swift, SwiftUI, UIKit, AI integration, and modern architectural patterns like MVVM and Clean Architecture.
             </p>
             <p className={`text-lg leading-relaxed ${theme === "dark" ? "text-slate-200" : "text-foreground/80"}`}>
               Throughout my career, I've consistently delivered high-quality products on time, achieving a 95% on-time delivery rate. I'm passionate about mentoring junior developers, optimizing performance, and implementing robust CI/CD pipelines using GitHub Actions and Fastlane.
